@@ -4,7 +4,15 @@
  
 A 5-page Power BI dashboard built on SQL Server data. It analyzes revenue, ad spend, ROAS, engagement, audience and time patterns across 8 marketing channels and 32 campaigns.
  
-> Add your dashboard screenshots to `/screenshots` and reference them here.
+![Home](Image/Home.png)
+ 
+![Overview](Image/Overview.png)
+ 
+![Campaign & Channel](Image/campaign_channel.png)
+ 
+![Audience & Time](Image/audience_time.png)
+ 
+![Insights](Image/insights.png)
  
 ---
  
@@ -113,10 +121,10 @@ These are suggestions to test, not conclusions proven by the data.
 ```
 marketing-campaign-dashboard/
 ├── README.md
-├── marketing_dashboard.pbix
-├── sql/
-│   └── marketing_analysis.sql
-└── screenshots/
+├── marketing.pbix
+├── SQL Analysis Script.sql
+└── Image/
+    └── dashboard page screenshots
 ```
  
 ---
@@ -124,4 +132,6 @@ marketing-campaign-dashboard/
 ## Author
  
 **Habiba Mostafa** | Junior Data Analyst | Power BI, SQL, DAX, Excel, Python
+ 
+[LinkedIn](https://www.linkedin.com/in/habiba-mostafa-144043327/) | [GitHub](https://github.com/habibamostafa2235)
  
