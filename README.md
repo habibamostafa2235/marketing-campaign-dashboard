@@ -133,5 +133,3 @@ marketing-campaign-dashboard/
  
 **Habiba Mostafa** | Junior Data Analyst | Power BI, SQL, DAX, Excel, Python
  
-[LinkedIn](https://www.linkedin.com/in/habiba-mostafa-144043327/) | [GitHub](https://github.com/habibamostafa2235)
- 
